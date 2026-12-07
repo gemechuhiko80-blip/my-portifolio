@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gemechu's Portfolio</title>
+  <meta name="description" content="Portfolio of Gemechu Hiko, a 3rd-year Computer Science student from Ethiopia.">
+
+  <!-- Fonts: Bricolage Grotesque for headings, Inter for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <div class="logo-container">
+        <img src="new logo.png" alt="Gemechu Hiko" class="logo">
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#future">Future</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <span aria-hidden="true" id="theme-icon">☾</span>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== 1. HERO ===== -->
+    <section class="hero container" id="top">
+      <div class="hero-text">
+        <p class="hero-role">Computer Science Student</p>
+        <h1>GEMECHU HIKO</h1>
+        <p class="hero-intro">
+          I am a third-year Computer Science student  at ARSI University from Ethiopia . I am building real programming skills, one project at a time, to start my career in software development.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+
+      <!-- Memorable element: a "currently learning" card -->
+      <aside class="learning-card" aria-label="What I am learning now">
+        <h2>Learning right now</h2>
+        <ul>
+          <li><strong>Java</strong><span>Deitel, <em>Java How to Program</em></li>
+          <li><strong>Automata Theory</strong><span>Formal languages and machines</span></li>
+          <li><strong>Full-stack web</strong><span>HTML, CSS, JavaScript, and more</span></li>
+        </ul>
+        <!-- Edit this list so it always matches what you really study -->
+      </aside>
+    </section>
+
+    <!-- ===== 2. ABOUT ===== -->
+    <section class="section container" id="about">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="prose">
+          <p>I was born In Shashamne and I grow up in Asella also I had studied my primary and secondary in Asella Town.</p>
+          <p>I Choice Computer Science Because I'm Really Passionate 
+            About Thinking the Way to solve Logically and Critical things that the computer
+            uses to solve the problem and I belief In my self and In Future I want to 
+            Develop Practical skill that Make me Programmer and AI Engineer.
+          </p>
+          <p>OutSide School,I love To Read Historical Books and I love to Play Football  </p>
+        </div>
+        <div class="callout">
+          <h3>How I learn</h3>
+          <p>
+            I study my university courses, and I also teach myself practical skills with free resources, because I want to be ready for real software work after graduation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. EDUCATION ===== -->
+    <section class="section container" id="education">
+      <h2>Education</h2>
+      <ol class="timeline">
+        <li>
+          <h3>BSc in Computer Science</h3>
+          <p class="meta">ARSI UNIVERSITY, ASELLA: Ethiopia</p>
+          <p>Courses I have studied or am studying:</p>
+          <ul class="chips">
+            <li>Automata Theory</li>
+            <li>Object-Oriented Programming (Java)</li>
+            <li>Website Development</li>
+            <li>Software Engineering</li>
+            <li>JavaScript</li>
+          </ul>
+        </li>
+
+      </ol>
+    </section>
+
+    <!-- ===== 4. SKILLS ===== -->
+    <section class="section container" id="skills">
+      <h2>Skills</h2>
+      <p class="section-note">I show my level honestly, so you know what to expect.</p>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul>
+            <li>Java <span class="level">Medium</span></li>
+            <li>JavaScript <span class="level">Learning</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Web</h3>
+          <ul>
+            <li>HTML and CSS <span class="level">medium</span></li>
+            <li>JavaScript <span class="level">Learning</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools</h3>
+          <ul>
+            <li>Git and GitHub <span class="level">Basic</span></li>
+            <li>VsCode</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Soft skills</h3>
+          <ul>
+            <li>Self-directed learning</li>
+            <li> teamwork, communication, etc.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. PROJECTS ===== -->
+    <section class="section container" id="projects">
+      <h2>Projects</h2>
+      <p class="section-note">This is My Current work overview.But I belief I consistent I'm learning
+        To develop my skills further.and believe in my self and my abilities. </p>
+      <div class="projects-grid">
+        <article class="project">
+          <h3>Odaa Recipies</h3>
+          <p>It Show List's of the Menu of Foods which is simple to show how we use to apply HTML and CSS Select item
+            from the list. </p>
+          <ul class="chips"><li>Java</li></ul>
+          <a class="project-link" href="https://github.com/gemechuhiko80-blip/Odaa-Recipies" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article class="project">
+          <h3>Rock paper scissors Game</h3>
+          <p> A simple implementation of the classic Rock, Paper, Scissors game using HTML, CSS, and JavaScript.</p>
+          <ul class="chips"><li>JavaScript</li></ul>
+          <a class="project-link" href="https://github.com/gemechuhiko80-blip/Rock-paper-scissors-Game" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article class="project">
+          <h3>Landing Page</h3>
+          <p>A simple landing page for a fictional company, showcasing their products and services.</p>
+          <ul class="chips"><li>HTML</li><li>CSS</li></ul>
+          <a class="project-link" href="https://github.com/gemechuhiko80-blip/Landing-Page" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 6. FUTURE GOALS ===== -->
+    <section class="section container" id="future">
+      <h2>Future goals</h2>
+      <ol class="timeline">
+        <li>
+          <h3>This year</h3>
+          <p>I will finish backend web development work, and complete my first three projects with UI design by integrating with Java.
+            focusing on to build real application that preforms real world tasks and solve a problem.looking for Internship and learning opportunities to gain practical experience.
+
+          </p>
+        </li>
+        <li>
+          <h3>Next 1 to 2 years</h3>
+          <p>To Professionalize my skills and Become a full-stack developer and build software that solves real problems.</p>
+        </li>
+        <li>
+          <h3>Next 3 to 5 years</h3>
+          <p>Continue to grow as a developer, take on more challenging projects, and potentially lead a development team.
+            and Learn more about AI and Machine Learning to build intelligent systems that can solve complex problems.
+          </p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== 7. CONTACT ===== -->
+    <section class="section container" id="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p>I am looking for internships and learning opportunities. Send me a message.</p>
+          <ul class="contact-list">
+            <li>
+              <a href="mailto:Gmail/gemechuhiko80@gmail.com">
+                <svg class="contact-icon contact-icon--outline" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <path d="m3 7 9 6 9-6"/>
+                </svg>
+                <span>Email</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/gemechuhiko80-blip" target="_blank" rel="noopener">
+                <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.03c-3.2.7-3.88-1.36-3.88-1.36-.53-1.33-1.3-1.69-1.3-1.69-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.05 1.8 2.75 1.28 3.42.98.11-.76.41-1.28.75-1.57-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.2-3.1-.12-.29-.52-1.47.11-3.06 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.84 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.59.23 2.77.11 3.06.75.81 1.2 1.84 1.2 3.1 0 4.42-2.68 5.39-5.24 5.68.41.36.78 1.07.78 2.16v3.2c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://web.telegram.org/k@gemewith1" target="_blank" rel="noopener">
+                <svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 11.944 0zm4.962 8.222c-.161 1.693-.86 5.8-1.216 7.69-.15.8-.447 1.067-.735 1.093-.624.058-1.098-.413-1.702-.81-.945-.62-1.48-1.006-2.397-1.611-1.06-.7-.373-1.086.232-1.714.159-.164 2.92-2.676 2.974-2.904.007-.029.014-.135-.052-.191-.066-.056-.163-.037-.233-.022-.1.022-1.697 1.078-4.792 3.169-.453.311-.862.463-1.228.455-.404-.009-1.182-.228-1.76-.416-.709-.23-1.273-.352-1.224-.743.025-.204.307-.412.847-.626 3.318-1.445 5.53-2.398 6.638-2.858 3.16-1.315 3.818-1.543 4.247-1.551.094-.002.304.022.44.132.115.092.147.216.159.303.012.088.027.287.015.443z"/>
+                </svg>
+                <span>Telegram</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- This form opens the visitor's email app. It needs no server. -->
+        <form class="contact-form" id="contact-form" novalidate>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <p class="form-status" id="form-status" role="status"></p>
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>&copy; <span id="year"></span> FutureTechGeme Responsive MyPortfolio I had built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="script (1).js"></script>
+</body>
+</html>
